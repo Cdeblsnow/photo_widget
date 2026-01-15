@@ -64,3 +64,7 @@ group :test do
   gem "capybara"
   gem "selenium-webdriver"
 end
+
+gem "figaro", "~> 1.3"
+
+gem "pexels", "~> 0.5.0"
