@@ -11,4 +11,6 @@ Rails.application.routes.draw do
 
   # Defines the root path route ("/")
   # root "posts#index"
+  root "static_pages#index"
+  post "/collection_submit", to: "static_pages#collection_search", as: "collection_submit"
 end

@@ -1,0 +1,8 @@
+<h1>Collection</h1>
+
+<%= form_with(url: collection_submit_path, scope: :collection, method: :post) do |form|%>
+    <%= form.label :collectionID, "Collection ID" %>
+    <%= form.text_field :collectionID %>
+
+    <%=form.submit "submit"%>
+<%end%>
