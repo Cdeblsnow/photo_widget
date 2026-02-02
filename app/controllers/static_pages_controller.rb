@@ -1,14 +1,18 @@
 class StaticPagesController < ApplicationController
   def index
-    @pictures = []
+    if params[:id_load].present?
+      client = Pexels::Client.new(ENV["pexel_api_kei"])
+      @pictures = client.collections[params[:id_load]].media
+    else
+      @pictures = []
+    end
   end
 
   def collection_search
-    client = Pexels::Client.new(ENV["pexel_api_kei"])
-    @pictures = client.collections[collection_params[:collectionID]].media
-    render :index
-    # redirect_to makes a new request to the browser, instance var is lose in this case
-    # render just use a view to display data, instance var is not lose
+    id = collection_params[:collectionID]
+
+    redirect_to root_path(id_load: id)
+    # set the id of the pexel collection in the url after page reload
   end
 
   def collection_params
