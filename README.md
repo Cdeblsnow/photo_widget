@@ -1,24 +1,8 @@
 # README
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+A photo app that allows the retrieval of a picture media collection from Pexels.com . </br>
+This is a project from the rails path from the Odin Project. </br>
+More info at: https://www.theodinproject.com/lessons/ruby-on-rails-pexels-api
 
-Things you may want to cover:
-
-* Ruby version
-
-* System dependencies
-
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+* ruby 3.3.5
+* Rails 8.0.4
